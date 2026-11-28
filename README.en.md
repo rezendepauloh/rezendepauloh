@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Paulo%20Henrique%20Rezende&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Enterprise%20Automation%20%26%20Full-Stack&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Paulo Henrique Rezende Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Paulo%20Henrique%20Rezende&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Enterprise%20Automation%20%7C%20Full-Stack&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Paulo Henrique Rezende Banner" />
 
 <!-- Language Switcher -->
 <p>
