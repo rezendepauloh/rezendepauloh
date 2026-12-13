@@ -3,13 +3,16 @@
 <!-- Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Paulo%20Henrique%20Rezende&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%7C%20Enterprise%20Automation%20%7C%20Full-Stack&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Paulo Henrique Rezende Banner" />
 
-<!-- Language Switcher -->
+<!-- Language Switcher & Portfolio -->
 <p>
   <a href="./README.md">
     <img src="https://img.shields.io/badge/Idioma-Portugu%C3%AAs%20(BR)-1E293B?style=for-the-badge" alt="Ler em Português" />
   </a>
   <a href="./README.en.md">
     <img src="https://img.shields.io/badge/Language-English%20(US)-0284C7?style=for-the-badge" alt="English (US)" />
+  </a>
+  <a href="https://rezendepauloh.github.io/?lang=en">
+    <img src="https://img.shields.io/badge/Portfolio-rezendepauloh.github.io-9ECE6A?style=for-the-badge&logo=githubpages&logoColor=0C0E10" alt="Web Portfolio" />
   </a>
 </p>
 
@@ -129,6 +132,9 @@ I turn manual workflows, repetitive tasks, and operational bottlenecks into **fa
 Looking to automate a workflow, build a custom system, or hire a versatile engineer for your team? **Feel free to reach out!**
 
 <div align="center">
+  <a href="https://rezendepauloh.github.io/?lang=en">
+    <img src="https://img.shields.io/badge/Portfolio-rezendepauloh.github.io-9ECE6A?style=for-the-badge&logo=githubpages&logoColor=0C0E10" alt="Portfolio" />
+  </a>
   <a href="https://www.linkedin.com/in/rezendepaulo/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>

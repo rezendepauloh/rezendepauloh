@@ -3,13 +3,16 @@
 <!-- Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=Paulo%20Henrique%20Rezende&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Engenheiro%20de%20Software%20%7C%20Automa%C3%A7%C3%A3o%20Corporativa%20%7C%20Full-Stack&descSize=18&descAlignY=62&animation=fadeIn" width="100%" alt="Banner Paulo Henrique Rezende" />
 
-<!-- Language Switcher -->
+<!-- Language Switcher & Portfolio -->
 <p>
   <a href="./README.md">
     <img src="https://img.shields.io/badge/Idioma-Portugu%C3%AAs%20(BR)-0284C7?style=for-the-badge" alt="Português (BR)" />
   </a>
   <a href="./README.en.md">
     <img src="https://img.shields.io/badge/Language-English%20(US)-1E293B?style=for-the-badge" alt="Read in English" />
+  </a>
+  <a href="https://rezendepauloh.github.io/">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-rezendepauloh.github.io-9ECE6A?style=for-the-badge&logo=githubpages&logoColor=0C0E10" alt="Portfólio Web" />
   </a>
 </p>
 
@@ -129,6 +132,9 @@ Transformo processos manuais, repetitivos e gargalos operacionais em **sistemas 
 Tem um processo que precisa ser automatizado, um sistema sob medida para tirar do papel ou busca um desenvolvedor versátil para o seu time? **Fique à vontade para entrar em contato!**
 
 <div align="center">
+  <a href="https://rezendepauloh.github.io/">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-rezendepauloh.github.io-9ECE6A?style=for-the-badge&logo=githubpages&logoColor=0C0E10" alt="Portfólio" />
+  </a>
   <a href="https://www.linkedin.com/in/rezendepaulo/">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
