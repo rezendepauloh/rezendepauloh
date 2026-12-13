@@ -35,7 +35,7 @@ Transformo processos manuais, repetitivos e gargalos operacionais em **sistemas 
 
 - 🏛️ **Trajetória consolidada em ambientes críticos e setor público**: atuação no **MPMS**, **UFMS**, **CGI/Enersul** (Data Center) e **TJMS**.
 - 🎓 **Mestrado em Computação Aplicada (UFMS)** com pesquisa em IoT e Machine Learning na **Embrapa Gado de Corte** e artigo publicado na *Brazilian Journal of Development* (apresentado na 71ª SBPC).
-- 📜 **Formação & Certificações**: Pós-graduação em Redes de Computadores (ESAB), **Microsoft Azure Fundamentals (AZ-900)** e **ITIL Foundations**.
+- 📜 **Formação & Certificações**: Pós-graduação em Redes de Computadores (ESAB), graduação em **Ciências Contábeis** (Unigran Capital — 6º semestre, conclusão prevista em 2028), **Microsoft Azure Fundamentals (AZ-900)** e **ITIL Foundations**.
 - ⚙️ **Entregas reais em produção**: automação de provisionamento e Active Directory (PowerShell) no MPMS, mapeamento de fibra óptica da UFMS (`fibras.ufms.br`) e automação de relatórios de backup em Data Center.
 
 ---
@@ -77,7 +77,19 @@ Transformo processos manuais, repetitivos e gargalos operacionais em **sistemas 
 | [**🔍 Verifica Nomes em Diários Oficiais**](https://github.com/rezendepauloh/verifica-nomes-diarios-oficiais) | Robô de varredura automatizada em fontes oficiais e central inteligente de editais com armazenamento incremental. | `Python` `Streamlit` `SQLite` |
 | [**📈 Inteligência Patrimonial (`paulo-investimentos-pessoais`)**](https://github.com/rezendepauloh/paulo-investimentos-pessoais) | Plataforma financeira em Python para análise, consolidação e acompanhamento de investimentos pessoais. | `Python` `Streamlit` `SQLite` `Google Sheets` |
 | [**🚀 Pop!_OS Workstation Setup**](https://github.com/rezendepauloh/popos-workstation-setup) | Provisionamento automatizado de ambiente de desenvolvimento Linux (Pop!_OS COSMIC, Wayland, Docker, WinApps). | `Rust` `Shell` `Docker` `Linux` |
+| [**🏠 UmbrelOS Scripts (`umbrelos-scripts`)**](https://github.com/rezendepauloh/umbrelos-scripts) | Coleção de scripts Shell para automação, manutenção e operação prática de servidores domésticos rodando UmbrelOS. | `Shell` `Bash` `UmbrelOS` `Docker` |
 | [**🐄 Monitoramento e Predição Bovina**](https://github.com/rezendepauloh/monitoramento-e-predicao-bovina) | Sistema preditivo desenvolvido no mestrado para a Embrapa Gado de Corte usando aprendizado de máquina. | `Python` `scikit-learn` `Django` |
+
+---
+
+## 🧩 Contribuições Open Source
+
+Participação ativa em projetos open source em **Rust** (ecossistema Artcraft / Storytold):
+
+- [**📝 WordCraft**](https://github.com/rezendepauloh/wordcraft) *(Issues & Pull Requests)* — Reimplementação open source do Microsoft Word em Rust puro.
+- [**📄 PdfCraft**](https://github.com/storytold/pdfcraft) *(Issues & QA)* — Leitor e editor de PDF open source escrito do zero em Rust puro.
+
+> 💡 **Quer ver os *case studies*, publicações, terminal interativo e versão CV/PDF?** Acesse meu portfólio completo em [**rezendepauloh.github.io**](https://rezendepauloh.github.io/).
 
 ---
 

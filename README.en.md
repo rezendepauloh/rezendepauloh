@@ -35,7 +35,7 @@ I turn manual workflows, repetitive tasks, and operational bottlenecks into **fa
 
 - 🏛️ **Proven track record in mission-critical & public-sector environments**: experience at **MPMS**, **UFMS**, **CGI/Enersul** (Data Center), and **TJMS**.
 - 🎓 **M.Sc. in Applied Computing (UFMS)** with applied IoT & Machine Learning research at **Embrapa Beef Cattle**, published in the *Brazilian Journal of Development* (presented at the 71st SBPC).
-- 📜 **Education & Certifications**: Postgraduate degree in Computer Networks (ESAB), **Microsoft Azure Fundamentals (AZ-900)**, and **ITIL Foundations**.
+- 📜 **Education & Certifications**: Postgraduate degree in Computer Networks (ESAB), B.Sc. in **Accounting** in progress (Unigran Capital — 6th semester, expected mid-2028), **Microsoft Azure Fundamentals (AZ-900)**, and **ITIL Foundations**.
 - ⚙️ **Real-world production deliveries**: PowerShell workstation provisioning & Active Directory automation at MPMS, optical fiber network mapping system for UFMS (`fibras.ufms.br`), and Data Center backup reporting automation.
 
 ---
@@ -77,7 +77,19 @@ I turn manual workflows, repetitive tasks, and operational bottlenecks into **fa
 | [**🔍 Official Gazette Monitor (`verifica-nomes-diarios-oficiais`)**](https://github.com/rezendepauloh/verifica-nomes-diarios-oficiais) | Automated scraping and monitoring tool for official government gazettes with incremental SQLite storage. | `Python` `Streamlit` `SQLite` |
 | [**📈 Personal Investments Platform (`paulo-investimentos-pessoais`)**](https://github.com/rezendepauloh/paulo-investimentos-pessoais) | Python financial intelligence dashboard for portfolio tracking, consolidation, and analysis. | `Python` `Streamlit` `SQLite` `Google Sheets` |
 | [**🚀 Pop!_OS Workstation Setup**](https://github.com/rezendepauloh/popos-workstation-setup) | Automated Linux developer workstation provisioning (Pop!_OS COSMIC, Wayland, Docker, WinApps). | `Rust` `Shell` `Docker` `Linux` |
+| [**🏠 UmbrelOS Scripts (`umbrelos-scripts`)**](https://github.com/rezendepauloh/umbrelos-scripts) | Collection of Shell scripts for automating, maintaining, and operating self-hosted UmbrelOS home servers. | `Shell` `Bash` `UmbrelOS` `Docker` |
 | [**🐄 Livestock Monitoring & Prediction**](https://github.com/rezendepauloh/monitoramento-e-predicao-bovina) | Master's thesis predictive system built for Embrapa Beef Cattle using machine learning. | `Python` `scikit-learn` `Django` |
+
+---
+
+## 🧩 Open Source Contributions
+
+Active participation in pure-**Rust** open-source projects (Artcraft / Storytold ecosystem):
+
+- [**📝 WordCraft**](https://github.com/rezendepauloh/wordcraft) *(Issues & Pull Requests)* — Open-source, clean-room reimplementation of Microsoft Word in pure Rust.
+- [**📄 PdfCraft**](https://github.com/storytold/pdfcraft) *(Issues & QA)* — Open-source PDF reader and editor written from scratch in pure Rust.
+
+> 💡 **Want to explore case studies, publications, the interactive terminal, and a printable CV/PDF?** Visit my full portfolio at [**rezendepauloh.github.io**](https://rezendepauloh.github.io/?lang=en).
 
 ---
 
