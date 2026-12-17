@@ -68,7 +68,7 @@ Transformo processos manuais, repetitivos e gargalos operacionais em **sistemas 
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Aplicações Web & Dashboards de Dados</h3>
-      <p>Desenvolvimento de sistemas web completos, painéis analíticos e plataformas financeiras/operacionais com <b>Python (Streamlit, Django)</b>, <b>TypeScript / React / Next.js</b> e bancos relacionais.</p>
+      <p>Desenvolvimento de sistemas web completos, painéis analíticos e plataformas financeiras/operacionais com <b>Python (FastAPI, Streamlit, Polars)</b>, <b>TypeScript / React / Next.js</b> e bancos relacionais.</p>
     </td>
   </tr>
   <tr>
@@ -96,7 +96,7 @@ Transformo processos manuais, repetitivos e gargalos operacionais em **sistemas 
 | [**📈 Inteligência Patrimonial (`paulo-investimentos-pessoais`)**](https://github.com/rezendepauloh/paulo-investimentos-pessoais) | Plataforma financeira em Python para análise, consolidação e acompanhamento de investimentos pessoais. | `Python` `Streamlit` `SQLite` `Google Sheets` |
 | [**🚀 Pop!_OS Workstation Setup**](https://github.com/rezendepauloh/popos-workstation-setup) | Provisionamento automatizado de ambiente de desenvolvimento Linux (Pop!_OS COSMIC, Wayland, Docker, WinApps). | `Rust` `Shell` `Docker` `Linux` |
 | [**🏠 UmbrelOS Scripts (`umbrelos-scripts`)**](https://github.com/rezendepauloh/umbrelos-scripts) | Coleção de scripts Shell para automação, manutenção e operação prática de servidores domésticos rodando UmbrelOS. | `Shell` `Bash` `UmbrelOS` `Docker` |
-| [**🐄 Monitoramento e Predição Bovina**](https://github.com/rezendepauloh/monitoramento-e-predicao-bovina) | Sistema preditivo desenvolvido no mestrado para a Embrapa Gado de Corte usando aprendizado de máquina. | `Python` `scikit-learn` `Django` |
+| [**🐄 Monitoramento e Predição Bovina**](https://github.com/rezendepauloh/monitoramento-e-predicao-bovina) | Ecossistema completo de Pecuária de Precisão (Mestrado UFMS / Embrapa): firmware de coleira, PWA coletor offline-first, pré-processamento em Polars, ML em scikit-learn e dashboard FastAPI/WebGL2. | `Python` `Polars` `scikit-learn` `FastAPI` `Docker` `C++11` |
 
 ---
 
@@ -126,7 +126,8 @@ Participação ativa em projetos open source em **Rust** (ecossistema Artcraft /
 <p>
   <img src="https://img.shields.io/badge/.NET%208-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white" alt="Polars" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />

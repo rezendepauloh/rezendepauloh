@@ -68,7 +68,7 @@ Installable **PWA** built with vanilla HTML, CSS & JS in an **Omarchy × 8-bit t
     </td>
     <td width="50%" valign="top">
       <h3>🌐 Full-Stack Web Apps & Data Dashboards</h3>
-      <p>End-to-end web applications, analytical dashboards, and financial/operational platforms built with <b>Python (Streamlit, Django)</b>, <b>TypeScript / React / Next.js</b>, and relational databases.</p>
+      <p>End-to-end web applications, analytical dashboards, and financial/operational platforms built with <b>Python (FastAPI, Streamlit, Polars)</b>, <b>TypeScript / React / Next.js</b>, and relational databases.</p>
     </td>
   </tr>
   <tr>
@@ -96,7 +96,7 @@ Installable **PWA** built with vanilla HTML, CSS & JS in an **Omarchy × 8-bit t
 | [**📈 Personal Investments Platform (`paulo-investimentos-pessoais`)**](https://github.com/rezendepauloh/paulo-investimentos-pessoais) | Python financial intelligence dashboard for portfolio tracking, consolidation, and analysis. | `Python` `Streamlit` `SQLite` `Google Sheets` |
 | [**🚀 Pop!_OS Workstation Setup**](https://github.com/rezendepauloh/popos-workstation-setup) | Automated Linux developer workstation provisioning (Pop!_OS COSMIC, Wayland, Docker, WinApps). | `Rust` `Shell` `Docker` `Linux` |
 | [**🏠 UmbrelOS Scripts (`umbrelos-scripts`)**](https://github.com/rezendepauloh/umbrelos-scripts) | Collection of Shell scripts for automating, maintaining, and operating self-hosted UmbrelOS home servers. | `Shell` `Bash` `UmbrelOS` `Docker` |
-| [**🐄 Livestock Monitoring & Prediction**](https://github.com/rezendepauloh/monitoramento-e-predicao-bovina) | Master's thesis predictive system built for Embrapa Beef Cattle using machine learning. | `Python` `scikit-learn` `Django` |
+| [**🐄 Cattle Behavior Monitoring & Prediction**](https://github.com/rezendepauloh/monitoramento-e-predicao-bovina) | End-to-end Precision Livestock Farming ecosystem (M.Sc. UFMS / Embrapa): collar firmware, offline-first PWA collector, Polars preprocessing, scikit-learn ML & FastAPI/WebGL2 dashboard. | `Python` `Polars` `scikit-learn` `FastAPI` `Docker` `C++11` |
 
 ---
 
@@ -126,7 +126,8 @@ Active participation in pure-**Rust** open-source projects (Artcraft / Storytold
 <p>
   <img src="https://img.shields.io/badge/.NET%208-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET 8" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Polars-CD792C?style=for-the-badge&logo=polars&logoColor=white" alt="Polars" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn" />
