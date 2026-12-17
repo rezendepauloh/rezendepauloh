@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Paulo Henrique Gonçalves Rezende — Engenheiro de Software, Automação Corporativa e Full-Stack">
+  <defs>
+    <pattern id="pixelGridPt" width="24" height="24" patternUnits="userSpaceOnUse">
+      <rect x="6" y="6" width="4" height="4" fill="#2b3822" opacity="0.65"/>
+      <rect x="18" y="18" width="4" height="4" fill="#24283b" opacity="0.7"/>
+    </pattern>
+    <linearGradient id="fadeMaskPt" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0e0e14" stop-opacity="0.96"/>
+      <stop offset="58%" stop-color="#0e0e14" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0e0e14" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="1200" height="248" fill="#0e0e14"/>
+  <rect x="1" y="1" width="1198" height="246" fill="none" stroke="#414868" stroke-width="2"/>
+
+  <!-- 8-bit Pixel Field Background -->
+  <rect x="2" y="38" width="1196" height="208" fill="url(#pixelGridPt)"/>
+
+  <!-- Highlighted 8-bit Pixel Wave (Right Side) -->
+  <g shape-rendering="crispEdges">
+    <rect x="930" y="66" width="6" height="6" fill="#57733c"/>
+    <rect x="954" y="66" width="6" height="6" fill="#9ece6a"/>
+    <rect x="978" y="66" width="6" height="6" fill="#57733c"/>
+    <rect x="1026" y="66" width="6" height="6" fill="#7aa2f7" opacity="0.8"/>
+    <rect x="1098" y="66" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1146" y="66" width="6" height="6" fill="#57733c"/>
+
+    <rect x="906" y="90" width="6" height="6" fill="#57733c"/>
+    <rect x="954" y="90" width="6" height="6" fill="#bbdd97"/>
+    <rect x="1002" y="90" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1050" y="90" width="6" height="6" fill="#57733c"/>
+    <rect x="1074" y="90" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1122" y="90" width="6" height="6" fill="#bbdd97"/>
+
+    <rect x="882" y="114" width="6" height="6" fill="#57733c"/>
+    <rect x="930" y="114" width="6" height="6" fill="#9ece6a"/>
+    <rect x="978" y="114" width="6" height="6" fill="#bbdd97"/>
+    <rect x="1026" y="114" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1098" y="114" width="6" height="6" fill="#7aa2f7" opacity="0.85"/>
+    <rect x="1146" y="114" width="6" height="6" fill="#9ece6a"/>
+
+    <rect x="906" y="138" width="6" height="6" fill="#9ece6a"/>
+    <rect x="954" y="138" width="6" height="6" fill="#57733c"/>
+    <rect x="1002" y="138" width="6" height="6" fill="#bbdd97"/>
+    <rect x="1050" y="138" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1122" y="138" width="6" height="6" fill="#57733c"/>
+
+    <rect x="882" y="162" width="6" height="6" fill="#57733c"/>
+    <rect x="930" y="162" width="6" height="6" fill="#bbdd97"/>
+    <rect x="978" y="162" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1026" y="162" width="6" height="6" fill="#57733c"/>
+    <rect x="1074" y="162" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1146" y="162" width="6" height="6" fill="#bbdd97"/>
+
+    <rect x="954" y="186" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1002" y="186" width="6" height="6" fill="#57733c"/>
+    <rect x="1050" y="186" width="6" height="6" fill="#7aa2f7" opacity="0.75"/>
+    <rect x="1098" y="186" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1122" y="186" width="6" height="6" fill="#57733c"/>
+
+    <rect x="930" y="210" width="6" height="6" fill="#57733c"/>
+    <rect x="1026" y="210" width="6" height="6" fill="#9ece6a"/>
+    <rect x="1074" y="210" width="6" height="6" fill="#57733c"/>
+    <rect x="1146" y="210" width="6" height="6" fill="#9ece6a"/>
+  </g>
+
+  <!-- Subtle readability veil on left -->
+  <rect x="2" y="38" width="1196" height="208" fill="url(#fadeMaskPt)"/>
+
+  <!-- Waybar Top Strip -->
+  <rect x="2" y="2" width="1196" height="36" fill="#13141c"/>
+  <line x1="2" y1="38" x2="1198" y2="38" stroke="#292e42" stroke-width="1"/>
+
+  <!-- Waybar Left -->
+  <rect x="18" y="10" width="54" height="20" fill="#9ece6a" shape-rendering="crispEdges"/>
+  <text x="45" y="24" text-anchor="middle" fill="#0c0e10" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700">WS 01</text>
+  <text x="84" y="24" fill="#414868" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">//</text>
+  <text x="108" y="24" fill="#a9b1d6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">paulo@rezendepauloh:~/perfil</text>
+
+  <!-- Waybar Right -->
+  <text x="1180" y="24" text-anchor="end" fill="#8b93b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">CAMPO GRANDE, MS (BR)  |  TEMA: TOKYO-NIGHT  |  TERMINAL 8-BIT</text>
+
+  <!-- Left 8-bit Emblem Box -->
+  <g transform="translate(36, 72)" shape-rendering="crispEdges">
+    <rect width="84" height="84" fill="#13141c" stroke="#414868" stroke-width="2"/>
+    <rect x="4" y="4" width="76" height="76" fill="#0e0e14"/>
+    <!-- Pixel ">_" -->
+    <rect x="16" y="22" width="8" height="8" fill="#9ece6a"/>
+    <rect x="24" y="30" width="8" height="8" fill="#9ece6a"/>
+    <rect x="32" y="38" width="8" height="8" fill="#9ece6a"/>
+    <rect x="24" y="46" width="8" height="8" fill="#9ece6a"/>
+    <rect x="16" y="54" width="8" height="8" fill="#9ece6a"/>
+    <rect x="44" y="54" width="24" height="8" fill="#c0caf5"/>
+  </g>
+
+  <!-- Main Identity Copy -->
+  <g transform="translate(148, 76)">
+    <!-- Kicker Tag -->
+    <rect x="0" y="0" width="198" height="22" fill="#1f2a1d" stroke="#9ece6a" stroke-width="1" shape-rendering="crispEdges"/>
+    <text x="10" y="15" fill="#9ece6a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8">OMARCHY // PERFIL 8-BIT</text>
+
+    <!-- Name -->
+    <text x="0" y="62" fill="#c0caf5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="30" font-weight="700" letter-spacing="-0.6">Paulo Henrique <tspan fill="#9ece6a">Gonçalves Rezende</tspan></text>
+
+    <!-- Role Subtitle -->
+    <text x="0" y="96" fill="#a9b1d6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">Engenheiro de Software  ·  Automação Corporativa  ·  Full-Stack  ·  M.Sc. (UFMS)</text>
+
+    <!-- Bottom Terminal Status Line -->
+    <rect x="0" y="114" width="8" height="8" fill="#9ece6a" shape-rendering="crispEdges"/>
+    <text x="16" y="122" fill="#9ece6a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">ONLINE</text>
+    <text x="72" y="122" fill="#8b93b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">— Aberto a Projetos &amp; Consultoria  ·  rezendepauloh.github.io</text>
+  </g>
+
+  <!-- Bottom Accent Line -->
+  <rect x="2" y="243" width="1196" height="3" fill="#9ece6a" opacity="0.85" shape-rendering="crispEdges"/>
+</svg>

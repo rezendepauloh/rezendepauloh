@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 44" width="1200" height="44" role="img" aria-label="Omarchy 8-bit terminal footer">
+  <rect width="1200" height="44" fill="#13141c"/>
+  <rect x="1" y="1" width="1198" height="42" fill="none" stroke="#414868" stroke-width="1"/>
+  <rect x="2" y="2" width="1196" height="2" fill="#9ece6a" opacity="0.8" shape-rendering="crispEdges"/>
+  <text x="20" y="27" fill="#9ece6a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">&gt;_</text>
+  <text x="42" y="27" fill="#a9b1d6" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">paulo@rezendepauloh — Campo Grande, MS (BR)</text>
+  <text x="1180" y="27" text-anchor="end" fill="#8b93b8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">OMARCHY × 8-BIT  |  rezendepauloh.github.io</text>
+</svg>
