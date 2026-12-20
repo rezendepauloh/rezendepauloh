@@ -102,10 +102,11 @@ Transformo processos manuais, repetitivos e gargalos operacionais em **sistemas 
 
 ## `05 // ~/oss` — Contribuições Open Source
 
-Participação ativa em projetos open source em **Rust** (ecossistema Artcraft / Storytold):
+Participação ativa em projetos open source em **Rust** (Artcraft, Storytold e Textic):
 
 - [**📝 WordCraft**](https://github.com/rezendepauloh/wordcraft) *(Issues & Pull Requests)* — Reimplementação open source do Microsoft Word em Rust puro.
 - [**📄 PdfCraft**](https://github.com/storytold/pdfcraft) *(Issues & QA)* — Leitor e editor de PDF open source escrito do zero em Rust puro.
+- [**📂 TExplorer**](https://github.com/Textic/TExplorer) *(Linux · Issues & PRs)* — Explorador de arquivos rápido com aceleração por GPU em Rust (GPUI), criado por Daniel Gonzalez Meneses ([@Textic](https://github.com/Textic)). Contribuições voltadas à versão Linux com testes, issues e melhorias.
 
 ---
 

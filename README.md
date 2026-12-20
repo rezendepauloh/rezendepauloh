@@ -102,10 +102,11 @@ Installable **PWA** built with vanilla HTML, CSS & JS in an **Omarchy × 8-bit t
 
 ## `05 // ~/oss` — Open Source Contributions
 
-Active participation in pure-**Rust** open-source projects (Artcraft / Storytold ecosystem):
+Active participation in open-source **Rust** projects (Artcraft, Storytold & Textic):
 
 - [**📝 WordCraft**](https://github.com/rezendepauloh/wordcraft) *(Issues & Pull Requests)* — Open-source, clean-room reimplementation of Microsoft Word in pure Rust.
 - [**📄 PdfCraft**](https://github.com/storytold/pdfcraft) *(Issues & QA)* — Open-source PDF reader and editor written from scratch in pure Rust.
+- [**📂 TExplorer**](https://github.com/Textic/TExplorer) *(Linux · Issues & PRs)* — Fast GPU-accelerated file explorer in Rust (GPUI), created by Daniel Gonzalez Meneses ([@Textic](https://github.com/Textic)). Contributions focused on the Linux build via testing, issues, and improvements.
 
 ---
 
